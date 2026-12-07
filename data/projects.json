@@ -9,7 +9,7 @@
     "githubUrl": "https://github.com/pablodominguez0226-ai",
     "linkedinUrl": "https://www.linkedin.com/in/pablo-dominguez-460a811a1/",
     "cvUrl": "cv.pdf",
-    "lastPortfolioSync": "2026-12-07T19:50:00Z"
+    "lastPortfolioSync": "2026-12-07T20:00:54Z"
   },
   "projects": [
     {
@@ -35,9 +35,18 @@
         "Systemd"
       ],
       "metrics": [
-        { "label": "Push Telemetría", "value": "1.5s WS" },
-        { "label": "Agentes Activos", "value": "BTC · GOLD · DERIV" },
-        { "label": "Aislamiento DB", "value": "URI ?mode=ro" }
+        {
+          "label": "Push Telemetría",
+          "value": "1.5s WS"
+        },
+        {
+          "label": "Agentes Activos",
+          "value": "BTC · GOLD · DERIV"
+        },
+        {
+          "label": "Aislamiento DB",
+          "value": "URI ?mode=ro"
+        }
       ],
       "architectureNotes": [
         "Lectura SQLite estrictamente no bloqueante (?mode=ro + PRAGMA query_only=ON) para no interferir con la latencia de ejecución de órdenes MT5.",
@@ -56,7 +65,7 @@
       "demoTitle": "Sandbox Trading Hub · Lotaje & Agentes",
       "repositoryUrl": "https://github.com/pablodominguez0226-ai/multi-agent-trading-telemetry-hub",
       "githubSync": {
-        "lastUpdated": "2026-11-28T16:18:02Z",
+        "lastUpdated": "2026-12-07T18:46:19Z",
         "latestCommitSha": "e7ffca9",
         "latestCommitMessage": "feat: add trading control plane master orchestrator and risk guard",
         "primaryLanguage": "TypeScript / Python"
@@ -85,9 +94,18 @@
         "IMAP / SMTP"
       ],
       "metrics": [
-        { "label": "Cola Transaccional", "value": "SQLite WAL" },
-        { "label": "Guardrail Browser", "value": "Semaphore(1)" },
-        { "label": "Pipeline", "value": "5 Etapas Async" }
+        {
+          "label": "Cola Transaccional",
+          "value": "SQLite WAL"
+        },
+        {
+          "label": "Guardrail Browser",
+          "value": "Semaphore(1)"
+        },
+        {
+          "label": "Pipeline",
+          "value": "5 Etapas Async"
+        }
       ],
       "architectureNotes": [
         "Cola de prioridades determinista: GITHUB_SYNC (P1) -> JOB_SCOUT (P2) -> ATS_MATCH (P3) -> LINKEDIN_POST (P4) -> GMAIL_REPLY (P5).",
@@ -134,9 +152,18 @@
         "Monorepo Workspaces"
       ],
       "metrics": [
-        { "label": "Arquitectura", "value": "Monorepo TS" },
-        { "label": "Persistencia", "value": "Prisma + SQLite" },
-        { "label": "Motor", "value": "Replanificador" }
+        {
+          "label": "Arquitectura",
+          "value": "Monorepo TS"
+        },
+        {
+          "label": "Persistencia",
+          "value": "Prisma + SQLite"
+        },
+        {
+          "label": "Motor",
+          "value": "Replanificador"
+        }
       ],
       "architectureNotes": [
         "Separación limpia en npm workspaces (/client y /server) con contratos de tipos compartidos.",
@@ -159,9 +186,9 @@
       "demoTitle": "Sandbox LifeFlow · Bloques & KPIs",
       "repositoryUrl": "https://github.com/pablodominguez0226-ai/LifeFlow",
       "githubSync": {
-        "lastUpdated": "2026-11-05T22:14:46Z",
+        "lastUpdated": "2026-12-07T18:01:40Z",
         "latestCommitSha": "22a9d99",
-        "latestCommitMessage": "feat: AI onboarding, finance/portfolio modules, recurring planner",
+        "latestCommitMessage": "feat: AI onboarding, finance/portfolio modules, recurring planner & test suite",
         "primaryLanguage": "TypeScript"
       }
     },
@@ -187,9 +214,18 @@
         "Nginx Proxy"
       ],
       "metrics": [
-        { "label": "Despliegue", "value": "Docker + Nginx" },
-        { "label": "Backups", "value": "SQLite Hot Backup" },
-        { "label": "Analítica", "value": "KPIs en Tiempo Real" }
+        {
+          "label": "Despliegue",
+          "value": "Docker + Nginx"
+        },
+        {
+          "label": "Backups",
+          "value": "SQLite Hot Backup"
+        },
+        {
+          "label": "Analítica",
+          "value": "KPIs en Tiempo Real"
+        }
       ],
       "architectureNotes": [
         "Arquitectura desacoplada detrás de Nginx Reverse Proxy sirviendo SPA compilada y enrutando /api/ hacia Uvicorn/FastAPI.",
@@ -212,9 +248,9 @@
       "demoTitle": "Sandbox FiTracker · Flujos & KPIs",
       "repositoryUrl": "https://github.com/pablodominguez0226-ai/FitTracker",
       "githubSync": {
-        "lastUpdated": "2026-11-04T18:32:34Z",
+        "lastUpdated": "2026-12-07T18:01:36Z",
         "latestCommitSha": "9deb08d",
-        "latestCommitMessage": "feat: strength analytics, load calculator, muscle radar, nutrition & backups",
+        "latestCommitMessage": "feat: strength analytics, load calculator, muscle radar, nutrition & automated backups",
         "primaryLanguage": "JavaScript / Python"
       }
     },
@@ -241,9 +277,18 @@
         "Bash Automation"
       ],
       "metrics": [
-        { "label": "Entorno", "value": "Linux 24/7" },
-        { "label": "Modelado", "value": "1FN -> 3FN / Star" },
-        { "label": "Idempotencia", "value": "100% Checksums" }
+        {
+          "label": "Entorno",
+          "value": "Linux 24/7"
+        },
+        {
+          "label": "Modelado",
+          "value": "1FN -> 3FN / Star"
+        },
+        {
+          "label": "Idempotencia",
+          "value": "100% Checksums"
+        }
       ],
       "architectureNotes": [
         "Ingesta incremental con deduplicación por hash y checkpoints transaccionales para reanudación segura.",
@@ -257,9 +302,9 @@
       "demoTitle": "Sandbox ETL · Simulador de Pipeline",
       "repositoryUrl": "https://github.com/pablodominguez0226-ai/data-engineering-lab-server-02",
       "githubSync": {
-        "lastUpdated": "2026-11-23T23:42:52Z",
-        "latestCommitSha": "auto-cv",
-        "latestCommitMessage": "auto-cv: sync production repositories and ETL telemetry",
+        "lastUpdated": "2026-12-07T20:00:50Z",
+        "latestCommitSha": "bcf86e6",
+        "latestCommitMessage": "auto-cv: sync 15 repositories [2026-12-07 20:00 ART]",
         "primaryLanguage": "Python"
       }
     }
