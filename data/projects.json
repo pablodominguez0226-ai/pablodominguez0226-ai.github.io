@@ -1,0 +1,267 @@
+{
+  "schemaVersion": "1.0.0",
+  "portfolioUrl": "https://pablodominguez0226-ai.github.io/",
+  "profile": {
+    "name": "Pablo Gabriel Domínguez",
+    "title": "Ingeniero en Sistemas · Backend, Data Engineering & Sistemas Autónomos",
+    "location": "Mendoza, Argentina · Remoto",
+    "email": "pablodominguez0226@gmail.com",
+    "githubUrl": "https://github.com/pablodominguez0226-ai",
+    "linkedinUrl": "https://www.linkedin.com/in/pablo-dominguez-460a811a1/",
+    "cvUrl": "cv.pdf",
+    "lastPortfolioSync": "2026-12-07T19:50:00Z"
+  },
+  "projects": [
+    {
+      "id": "trading-hub-3d",
+      "repoName": "multi-agent-trading-telemetry-hub",
+      "name": "Multi-Agent Trading Telemetry Hub",
+      "code": "trading-hub-3d",
+      "subtitle": "Motor cuantitativo multi-agente (BTC Futures, XAUUSD, Deriv Boom 500/900) con puente MetaTrader 5 y telemetría en vivo.",
+      "category": "Trading & Quant",
+      "status": "PROD · 24/7 SYSTEMD",
+      "accent": "cyan",
+      "summary": "Centro de comando y ejecución algorítmica que coordina agentes independientes para BTC Futures, Oro (XAUUSD) e índices sintéticos Deriv (Boom 500/900) conectados vía puente MetaTrader 5, gestión de riesgo dinámica (Structural Profit-Lock) y oficina de telemetría 2D/3D HiDPI a 60 FPS.",
+      "problem": "Operar múltiples motores cuantitativos aislados sin un plano de control unificado dificulta el control de exposición agregada, la detección de latencia en MetaTrader 5 y el bloqueo estructural de ganancias.",
+      "solution": "Backend asíncrono en FastAPI con colector no bloqueante sobre SQLite en modo estricto Read-Only WAL, WebSocket push cada 1.5s, kill-switch protegido por HMAC y HUD interactivo en Canvas 2D HiDPI / 3D.",
+      "stack": [
+        "Python 3.12",
+        "FastAPI",
+        "WebSockets",
+        "SQLite WAL (RO)",
+        "MetaTrader 5 Bridge",
+        "React 18 + TypeScript",
+        "Canvas HiDPI 60FPS",
+        "Systemd"
+      ],
+      "metrics": [
+        { "label": "Push Telemetría", "value": "1.5s WS" },
+        { "label": "Agentes Activos", "value": "BTC · GOLD · DERIV" },
+        { "label": "Aislamiento DB", "value": "URI ?mode=ro" }
+      ],
+      "architectureNotes": [
+        "Lectura SQLite estrictamente no bloqueante (?mode=ro + PRAGMA query_only=ON) para no interferir con la latencia de ejecución de órdenes MT5.",
+        "Control plane autenticado por X-API-Token (HMAC) conectado a sudoers Systemd y banderas flags/*.killswitch.",
+        "Motor de riesgo dinámico con cálculo de lotaje según balance, % de riesgo, distancia SL en pips y relación R:R estructural (1:1.65+).",
+        "Frontend Canvas 2D HiDPI / 3D con 4 salas conectadas (Oro, BTC, Deriv, Sala MT5) y zoom/pan fluido."
+      ],
+      "screenshots": [
+        {
+          "src": "assets/screenshots/project_4_live.png",
+          "caption": "Repositorio en GitHub (multi-agent-trading-telemetry-hub) con módulos backend, frontend, sdk y systemd."
+        }
+      ],
+      "diagramId": "trading-hub",
+      "demoType": "trading",
+      "demoTitle": "Sandbox Trading Hub · Lotaje & Agentes",
+      "repositoryUrl": "https://github.com/pablodominguez0226-ai/multi-agent-trading-telemetry-hub",
+      "githubSync": {
+        "lastUpdated": "2026-11-28T16:18:02Z",
+        "latestCommitSha": "e7ffca9",
+        "latestCommitMessage": "feat: add trading control plane master orchestrator and risk guard",
+        "primaryLanguage": "TypeScript / Python"
+      }
+    },
+    {
+      "id": "linkedin-bot-hunter",
+      "repoName": "linkedin-bot-hunter",
+      "name": "Career Hunter Orchestrator",
+      "code": "linkedin-bot-hunter",
+      "subtitle": "Orquestador asíncrono en Python + SQLite WAL con cola de prioridades, scoring ATS, CVs dinámicos y oficina 2D/3D.",
+      "category": "Data & Backend",
+      "status": "PROD · DAEMON WAL",
+      "accent": "emerald",
+      "summary": "Sistema autónomo de ingeniería de carrera que ejecuta scraping de vacantes, evaluación ATS con diccionario de sinonimia técnica, compilación de CVs PDF adaptados por vacante, sincronización automática con GitHub y oficina virtual 2D/3D en tiempo real.",
+      "problem": "Los flujos manuales de búsqueda laboral, filtrado de stacks y personalización de CV pierden velocidad frente a vacantes técnicas de alta rotación y carecen de trazabilidad transaccional.",
+      "solution": "Orquestador Python asyncio respaldado por cola de tareas persistente en SQLite WAL, semáforo Chromium(1) para evitar contención, guardrails estrictos en Gmail/LinkedIn y API REST de observabilidad.",
+      "stack": [
+        "Python 3.12",
+        "AsyncIO",
+        "SQLite WAL",
+        "aiohttp",
+        "Playwright / Chromium",
+        "FPDF / ATS Engine",
+        "Canvas 2D Office",
+        "IMAP / SMTP"
+      ],
+      "metrics": [
+        { "label": "Cola Transaccional", "value": "SQLite WAL" },
+        { "label": "Guardrail Browser", "value": "Semaphore(1)" },
+        { "label": "Pipeline", "value": "5 Etapas Async" }
+      ],
+      "architectureNotes": [
+        "Cola de prioridades determinista: GITHUB_SYNC (P1) -> JOB_SCOUT (P2) -> ATS_MATCH (P3) -> LINKEDIN_POST (P4) -> GMAIL_REPLY (P5).",
+        "Crash recovery automático: al reiniciar convierte tareas RUNNING huérfanas en PENDING o FAILED según reintentos.",
+        "Motor ATS con detección de stack obligatorio, penalización de roles no técnicos y compilación de CV adaptado por oferta.",
+        "Oficina Virtual interactiva en web_office.py con telemetría de agentes (Job Scout, ATS Matcher, CV Tailor, Gmail Auto-Reply, GitHub Sync)."
+      ],
+      "screenshots": [
+        {
+          "src": "assets/screenshots/project_1_live.png",
+          "caption": "Captura real de la Oficina Virtual 2D (web_office.py) monitoreando agentes, CV Vault y cola de vacantes."
+        }
+      ],
+      "diagramId": "career-hunter",
+      "demoType": "ats",
+      "demoTitle": "Sandbox Career ATS · Scoring en Vivo",
+      "repositoryUrl": "https://github.com/pablodominguez0226-ai",
+      "githubSync": {
+        "lastUpdated": "2026-12-07T19:48:00Z",
+        "latestCommitSha": "local-prod",
+        "latestCommitMessage": "feat: interactive portfolio sync & Gmail outreach guardrails",
+        "primaryLanguage": "Python"
+      }
+    },
+    {
+      "id": "lifeflow",
+      "repoName": "LifeFlow",
+      "name": "LifeFlow",
+      "code": "lifeflow",
+      "subtitle": "Sistema integral de planificación operativa, hábitos, gestión académica y control financiero.",
+      "category": "Apps & Gestión",
+      "status": "FULL-STACK · TS + PRISMA",
+      "accent": "cyan",
+      "summary": "Monorepo TypeScript diseñado bajo el principio de cumplimiento sostenible: motor de planificación semanal, gestión de bloques operativos y prioridades, seguimiento de hábitos y módulos de control financiero personal.",
+      "problem": "La fragmentación entre calendarios académicos, listas de tareas, hábitos de salud y presupuesto mensual genera sobrecarga cognitiva y replanificaciones manuales constantes.",
+      "solution": "Motor de planificación determinista en Express + Prisma + SQLite con algoritmo de prioridades, replanificación dinámica de bloques y dashboard React modular.",
+      "stack": [
+        "TypeScript",
+        "React",
+        "Node.js + Express",
+        "Prisma ORM",
+        "SQLite",
+        "Vitest",
+        "Monorepo Workspaces"
+      ],
+      "metrics": [
+        { "label": "Arquitectura", "value": "Monorepo TS" },
+        { "label": "Persistencia", "value": "Prisma + SQLite" },
+        { "label": "Motor", "value": "Replanificador" }
+      ],
+      "architectureNotes": [
+        "Separación limpia en npm workspaces (/client y /server) con contratos de tipos compartidos.",
+        "Planning Engine con fuente de verdad horaria, pesos por prioridad y protección de bloques de descanso y entrenamiento.",
+        "Módulos integrados de finanzas personales, metas recurrentes y tablero operativo diario.",
+        "Cobertura de reglas del planificador mediante pruebas unitarias con Vitest."
+      ],
+      "screenshots": [
+        {
+          "src": "assets/screenshots/project_2_live.png",
+          "caption": "Repositorio LifeFlow en GitHub con estructura modular client/server y commits recientes."
+        },
+        {
+          "src": "assets/screenshots/project_2_card.png",
+          "caption": "Ficha técnica del sistema LifeFlow."
+        }
+      ],
+      "diagramId": "lifeflow",
+      "demoType": "lifeflow",
+      "demoTitle": "Sandbox LifeFlow · Bloques & KPIs",
+      "repositoryUrl": "https://github.com/pablodominguez0226-ai/LifeFlow",
+      "githubSync": {
+        "lastUpdated": "2026-11-05T22:14:46Z",
+        "latestCommitSha": "22a9d99",
+        "latestCommitMessage": "feat: AI onboarding, finance/portfolio modules, recurring planner",
+        "primaryLanguage": "TypeScript"
+      }
+    },
+    {
+      "id": "fittracker",
+      "repoName": "FitTracker",
+      "name": "FiTracker",
+      "code": "fittracker",
+      "subtitle": "Plataforma de seguimiento financiero, análisis de flujos, métricas de rendimiento y analítica cuantitativa.",
+      "category": "Apps & Gestión",
+      "status": "PROD · DOCKER + FASTAPI",
+      "accent": "emerald",
+      "summary": "Aplicación full-stack contenerizada con Docker Compose y Nginx para seguimiento de flujos, métricas de rendimiento, cálculo determinista de progresión, control de carga/volumen y respaldos automatizados en caliente.",
+      "problem": "Los registros aislados en planillas impiden calcular métricas compuestas en tiempo real, auditar tendencias históricas o garantizar respaldos consistentes sin detener la operación.",
+      "solution": "Frontend React 19 + Recharts conectado a API FastAPI/SQLAlchemy con persistencia SQLite, IndexedDB para baja latencia y hot-backups automatizados con sqlite3.Connection.backup().",
+      "stack": [
+        "React 19",
+        "TypeScript",
+        "Python 3.12 + FastAPI",
+        "SQLAlchemy 2.0",
+        "SQLite + IndexedDB",
+        "Docker Compose",
+        "Nginx Proxy"
+      ],
+      "metrics": [
+        { "label": "Despliegue", "value": "Docker + Nginx" },
+        { "label": "Backups", "value": "SQLite Hot Backup" },
+        { "label": "Analítica", "value": "KPIs en Tiempo Real" }
+      ],
+      "architectureNotes": [
+        "Arquitectura desacoplada detrás de Nginx Reverse Proxy sirviendo SPA compilada y enrutando /api/ hacia Uvicorn/FastAPI.",
+        "Motor determinista compartido backend/frontend para cálculos consistentes sin divergencia de redondeo.",
+        "Respaldo en caliente con sqlite3.Connection.backup() y envío automatizado por Telegram con retención de 14 días.",
+        "Integración vía webhook saliente con LifeFlow para unificar seguimiento operativo."
+      ],
+      "screenshots": [
+        {
+          "src": "assets/screenshots/project_3_live.png",
+          "caption": "Repositorio FitTracker en GitHub con backend FastAPI, frontend React, prisma y scripts."
+        },
+        {
+          "src": "assets/screenshots/project_3_card.png",
+          "caption": "Ficha técnica del sistema FiTracker / FitTracker."
+        }
+      ],
+      "diagramId": "fittracker",
+      "demoType": "fittracker",
+      "demoTitle": "Sandbox FiTracker · Flujos & KPIs",
+      "repositoryUrl": "https://github.com/pablodominguez0226-ai/FitTracker",
+      "githubSync": {
+        "lastUpdated": "2026-11-04T18:32:34Z",
+        "latestCommitSha": "9deb08d",
+        "latestCommitMessage": "feat: strength analytics, load calculator, muscle radar, nutrition & backups",
+        "primaryLanguage": "JavaScript / Python"
+      }
+    },
+    {
+      "id": "data-engineering-lab-server-02",
+      "repoName": "data-engineering-lab-server-02",
+      "name": "Data Engineering Lab",
+      "code": "data-engineering-lab-server-02",
+      "subtitle": "Pipelines ETL, modelado analítico y automatización self-hosted en Linux.",
+      "category": "Data & Backend",
+      "status": "INFRA · LINUX SERVER",
+      "accent": "cyan",
+      "summary": "Laboratorio de ingeniería de datos self-hosted en Linux orientado a ingesta automatizada, normalización relacional (1FN-3FN), pipelines ETL idempotentes, control de calidad de datos y sincronización continua de artefactos técnicos.",
+      "problem": "Centralizar fuentes heterogéneas (APIs REST, logs operativos, bases transaccionales) requiere pipelines reproducibles, tolerantes a fallos y sin costos de infraestructura cloud innecesarios.",
+      "solution": "Pipelines Python modulares orquestados con Systemd y cron, esquemas analíticos en SQLite/PostgreSQL con validación de integridad y automatización GitOps de reportes y CV técnico.",
+      "stack": [
+        "Python 3.12",
+        "ETL Pipelines",
+        "SQL / Modelado 3FN",
+        "SQLite & PostgreSQL",
+        "Linux / Systemd",
+        "Docker",
+        "GitHub API",
+        "Bash Automation"
+      ],
+      "metrics": [
+        { "label": "Entorno", "value": "Linux 24/7" },
+        { "label": "Modelado", "value": "1FN -> 3FN / Star" },
+        { "label": "Idempotencia", "value": "100% Checksums" }
+      ],
+      "architectureNotes": [
+        "Ingesta incremental con deduplicación por hash y checkpoints transaccionales para reanudación segura.",
+        "Capa de transformación y normalización estricta con validación de tipos, nulos y reglas de dominio antes de la carga.",
+        "Orquestación en servidor Linux self-hosted bajo Systemd con rotación de logs y alertas automáticas.",
+        "Generación automatizada de documentación técnica y sincronización vía GitHub REST API."
+      ],
+      "screenshots": [],
+      "diagramId": "data-lab",
+      "demoType": "etl",
+      "demoTitle": "Sandbox ETL · Simulador de Pipeline",
+      "repositoryUrl": "https://github.com/pablodominguez0226-ai/data-engineering-lab-server-02",
+      "githubSync": {
+        "lastUpdated": "2026-11-23T23:42:52Z",
+        "latestCommitSha": "auto-cv",
+        "latestCommitMessage": "auto-cv: sync production repositories and ETL telemetry",
+        "primaryLanguage": "Python"
+      }
+    }
+  ]
+}
