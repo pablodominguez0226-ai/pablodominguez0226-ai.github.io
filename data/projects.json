@@ -8,8 +8,8 @@
     "email": "pablodominguez0226@gmail.com",
     "githubUrl": "https://github.com/pablodominguez0226-ai",
     "linkedinUrl": "https://www.linkedin.com/in/pablo-dominguez-460a811a1/",
-    "cvUrl": "cv.pdf",
-    "lastPortfolioSync": "2026-12-07T22:03:32Z"
+    "cvUrl": "assets/CV_Pablo_Gabriel_Dominguez.pdf",
+    "lastPortfolioSync": "2026-12-07T22:15:00Z"
   },
   "projects": [
     {
@@ -55,6 +55,10 @@
         "Frontend Canvas 2D HiDPI / 3D con 4 salas conectadas (Oro, BTC, Deriv, Sala MT5) y zoom/pan fluido."
       ],
       "screenshots": [
+        {
+          "src": "assets/screenshots/trading-hub-live.png",
+          "caption": "Captura real en producción de la oficina 2D/3D multi-agente: salas BTC Futures, Oro XAUUSD, Deriv Boom/Crash y Control Plane MT5 Bridge con telemetría en vivo."
+        },
         {
           "src": "assets/screenshots/project_4_live.png",
           "caption": "Repositorio en GitHub (multi-agent-trading-telemetry-hub) con módulos backend, frontend, sdk y systemd."
@@ -133,57 +137,58 @@
     {
       "id": "lifeflow",
       "repoName": "LifeFlow",
-      "name": "LifeFlow",
+      "name": "LifeFlow Core v2",
       "code": "lifeflow",
-      "subtitle": "Sistema integral de planificación operativa, hábitos, gestión académica y control financiero.",
+      "subtitle": "Sistema de planificación operativa con Smart Slot Manager Pomodoro dinámico, control de carga diaria, hábitos y gestión académica.",
       "category": "Apps & Gestión",
       "status": "FULL-STACK · TS + PRISMA",
       "accent": "cyan",
-      "summary": "Monorepo TypeScript diseñado bajo el principio de cumplimiento sostenible: motor de planificación semanal, gestión de bloques operativos y prioridades, seguimiento de hábitos y módulos de control financiero personal.",
-      "problem": "La fragmentación entre calendarios académicos, listas de tareas, hábitos de salud y presupuesto mensual genera sobrecarga cognitiva y replanificaciones manuales constantes.",
-      "solution": "Motor de planificación determinista en Express + Prisma + SQLite con algoritmo de prioridades, replanificación dinámica de bloques y dashboard React modular.",
+      "summary": "Monorepo TypeScript en producción (LifeFlow Core v2) orientado a planificación operativa sostenible: Smart Slot Manager con reemplazo dinámico Pomodoro, control de carga diaria en porcentaje sobre ventana de 16h, seguimiento de hábitos con rachas, gestión académica con prioridad por exámenes, cartera/trading y asistente de ideas IA.",
+      "problem": "La fragmentación entre entregas académicas, bloques de estudio profundo, hábitos diarios y control de carga horaria genera sobrecarga operativa y replanificaciones manuales constantes.",
+      "solution": "Motor de planificación determinista en Express + Prisma ORM + SQLite con Smart Slot Manager (Pomodoro dinámico), cálculo en vivo de carga diaria, hábitos recurrentes y dashboard modular en React 19 + TypeScript.",
       "stack": [
         "TypeScript",
-        "React",
+        "React 19",
         "Node.js + Express",
         "Prisma ORM",
         "SQLite",
+        "Smart Slot Pomodoro",
         "Vitest",
-        "Monorepo Workspaces"
+        "AI Onboarding"
       ],
       "metrics": [
         {
+          "label": "Foco Activo",
+          "value": "Smart Slot Pomodoro"
+        },
+        {
+          "label": "Carga Diaria",
+          "value": "Control 16h Live"
+        },
+        {
           "label": "Arquitectura",
-          "value": "Monorepo TS"
-        },
-        {
-          "label": "Persistencia",
-          "value": "Prisma + SQLite"
-        },
-        {
-          "label": "Motor",
-          "value": "Replanificador"
+          "value": "Monorepo TS + Prisma"
         }
       ],
       "architectureNotes": [
-        "Separación limpia en npm workspaces (/client y /server) con contratos de tipos compartidos.",
-        "Planning Engine con fuente de verdad horaria, pesos por prioridad y protección de bloques de descanso y entrenamiento.",
-        "Módulos integrados de finanzas personales, metas recurrentes y tablero operativo diario.",
-        "Cobertura de reglas del planificador mediante pruebas unitarias con Vitest."
+        "Smart Slot Manager con reemplazo dinámico Pomodoro y cronómetro operativo conectado al bloque activo de estudio o deep work.",
+        "Control cuantitativo de carga del día (% de horas ocupadas sobre ventana de 16h), bloques de estudio profundo y sueño & recuperación.",
+        "Módulos integrados de gestión académica (prioridad por exámenes), hábitos diarios con rachas, lectura y cartera.",
+        "Separación limpia en monorepo TypeScript (/client y /server) con Prisma ORM, SQLite ACID y tests unitarios con Vitest."
       ],
       "screenshots": [
         {
-          "src": "assets/screenshots/project_2_live.png",
-          "caption": "Repositorio LifeFlow en GitHub con estructura modular client/server y commits recientes."
+          "src": "assets/screenshots/lifeflow-live.png",
+          "caption": "Captura real en producción de LifeFlow Core v2: Smart Slot Manager (Pomodoro dinámico), control de carga diaria (84%), hábitos de hoy y agenda operativa."
         },
         {
-          "src": "assets/screenshots/project_2_card.png",
-          "caption": "Ficha técnica del sistema LifeFlow."
+          "src": "assets/screenshots/project_2_live.png",
+          "caption": "Repositorio LifeFlow en GitHub con estructura modular client/server y commits recientes."
         }
       ],
       "diagramId": "lifeflow",
       "demoType": "lifeflow",
-      "demoTitle": "Sandbox LifeFlow · Bloques & KPIs",
+      "demoTitle": "Sandbox LifeFlow Core v2 · Smart Slot & Carga Diaria",
       "repositoryUrl": "https://github.com/pablodominguez0226-ai/LifeFlow",
       "githubSync": {
         "lastUpdated": "2026-12-07T18:01:40Z",
@@ -195,57 +200,58 @@
     {
       "id": "fittracker",
       "repoName": "FitTracker",
-      "name": "FiTracker",
+      "name": "FiTracker PRO",
       "code": "fittracker",
-      "subtitle": "Plataforma de seguimiento financiero, análisis de flujos, métricas de rendimiento y analítica cuantitativa.",
+      "subtitle": "Plataforma Full-Stack de entrenamiento de fuerza, control de tonelaje y volumen, rutinas, métricas corporales y nutrición con sincronización en la nube.",
       "category": "Apps & Gestión",
       "status": "PROD · DOCKER + FASTAPI",
       "accent": "emerald",
-      "summary": "Aplicación full-stack contenerizada con Docker Compose y Nginx para seguimiento de flujos, métricas de rendimiento, cálculo determinista de progresión, control de carga/volumen y respaldos automatizados en caliente.",
-      "problem": "Los registros aislados en planillas impiden calcular métricas compuestas en tiempo real, auditar tendencias históricas o garantizar respaldos consistentes sin detener la operación.",
-      "solution": "Frontend React 19 + Recharts conectado a API FastAPI/SQLAlchemy con persistencia SQLite, IndexedDB para baja latencia y hot-backups automatizados con sqlite3.Connection.backup().",
+      "summary": "Plataforma Full-Stack contenerizada con Docker Compose y Nginx para entrenamiento de fuerza y rendimiento físico: registro de series y sesiones, cálculo determinista de tonelaje total, volumen semanal y e1RM (fórmula de Epley), rutinas guiadas, métricas corporales, nutrición y sincronización en la nube con respaldos SQLite automatizados.",
+      "problem": "Registrar entrenamientos de fuerza, progresión de tonelaje, 1RM estimado, métricas corporales y nutrición en planillas dispersas impide medir el progreso semanal con precisión o mantener sincronización confiable entre dispositivos.",
+      "solution": "Frontend React 19 + TypeScript + Recharts conectado vía Nginx a API FastAPI / SQLAlchemy 2.0 sobre SQLite con sincronización en la nube, motor determinista de e1RM/tonelaje y hot-backups automáticos con sqlite3.Connection.backup().",
       "stack": [
         "React 19",
         "TypeScript",
         "Python 3.12 + FastAPI",
         "SQLAlchemy 2.0",
-        "SQLite + IndexedDB",
+        "SQLite + Cloud Sync",
+        "Recharts",
         "Docker Compose",
         "Nginx Proxy"
       ],
       "metrics": [
         {
-          "label": "Despliegue",
-          "value": "Docker + Nginx"
+          "label": "Fuerza & 1RM",
+          "value": "Epley + Tonelaje"
         },
         {
-          "label": "Backups",
-          "value": "SQLite Hot Backup"
+          "label": "Módulos",
+          "value": "Rutinas · Nutrición"
         },
         {
-          "label": "Analítica",
-          "value": "KPIs en Tiempo Real"
+          "label": "Infra & Sync",
+          "value": "Docker + Cloud Sync"
         }
       ],
       "architectureNotes": [
-        "Arquitectura desacoplada detrás de Nginx Reverse Proxy sirviendo SPA compilada y enrutando /api/ hacia Uvicorn/FastAPI.",
-        "Motor determinista compartido backend/frontend para cálculos consistentes sin divergencia de redondeo.",
-        "Respaldo en caliente con sqlite3.Connection.backup() y envío automatizado por Telegram con retención de 14 días.",
-        "Integración vía webhook saliente con LifeFlow para unificar seguimiento operativo."
+        "Motor Strength Analytics con cálculo determinista de e1RM (Epley), tonelaje efectivo por sesión/semana y volumen total en series.",
+        "Gestión integral de rutinas guiadas (Tren Superior / Inferior / Fuerza), metas semanales, métricas corporales (peso y tendencias) y módulo de nutrición.",
+        "Arquitectura desacoplada detrás de Nginx Reverse Proxy sirviendo SPA React 19 y enrutando /api/ hacia Uvicorn/FastAPI con sincronización en la nube.",
+        "Respaldo en caliente con sqlite3.Connection.backup() y envío automatizado por Telegram con retención de 14 días e integración webhook con LifeFlow."
       ],
       "screenshots": [
         {
-          "src": "assets/screenshots/project_3_live.png",
-          "caption": "Repositorio FitTracker en GitHub con backend FastAPI, frontend React, prisma y scripts."
+          "src": "assets/screenshots/fitracker-live.png",
+          "caption": "Captura real en producción de FiTracker PRO: inicio de entrenamiento, tonelaje acumulado (44.8 Tn), volumen semanal (82 series), métricas corporales y sincronización en la nube."
         },
         {
-          "src": "assets/screenshots/project_3_card.png",
-          "caption": "Ficha técnica del sistema FiTracker / FitTracker."
+          "src": "assets/screenshots/project_3_live.png",
+          "caption": "Repositorio FitTracker en GitHub con backend FastAPI, frontend React, scripts de backup y Docker."
         }
       ],
       "diagramId": "fittracker",
       "demoType": "fittracker",
-      "demoTitle": "Sandbox FiTracker · Flujos & KPIs",
+      "demoTitle": "Sandbox FiTracker PRO · Series, Tonelaje & 1RM",
       "repositoryUrl": "https://github.com/pablodominguez0226-ai/FitTracker",
       "githubSync": {
         "lastUpdated": "2026-12-07T18:01:36Z",

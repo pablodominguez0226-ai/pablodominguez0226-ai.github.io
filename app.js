@@ -148,36 +148,36 @@ function renderArchitectureDiagram(diagramId) {
       </svg>
     `,
     lifeflow: `
-      <svg viewBox="0 0 720 340" role="img" aria-label="Diagrama de arquitectura LifeFlow" xmlns="http://www.w3.org/2000/svg">
+      <svg viewBox="0 0 720 340" role="img" aria-label="Diagrama de arquitectura LifeFlow Core v2" xmlns="http://www.w3.org/2000/svg">
         <defs>
           <marker id="arrow-lf" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
             <path d="M 0 1 L 10 5 L 0 9 z" fill="#38BDF8"/>
           </marker>
         </defs>
         <rect width="720" height="340" rx="12" fill="#070B12"/>
-        <text x="24" y="30" fill="#38BDF8" font-family="JetBrains Mono, monospace" font-size="12" font-weight="700">ARCH // LIFEFLOW MONOREPO (TYPESCRIPT + PRISMA + PLANNING ENGINE)</text>
+        <text x="24" y="30" fill="#38BDF8" font-family="JetBrains Mono, monospace" font-size="12" font-weight="700">ARCH // LIFEFLOW CORE v2 (SMART SLOT POMODORO + PRISMA + TS MONOREPO)</text>
 
         <rect x="28" y="80" width="180" height="176" rx="10" fill="#111827" stroke="#38BDF8" stroke-width="1.4"/>
         <text x="44" y="108" fill="#38BDF8" font-family="JetBrains Mono, monospace" font-size="11" font-weight="700">CLIENT WORKSPACE</text>
-        <text x="44" y="132" fill="#F3F4F6" font-family="Inter, sans-serif" font-size="13" font-weight="700">React + Vite UI</text>
-        <text x="44" y="156" fill="#9CA3AF" font-family="JetBrains Mono, monospace" font-size="10">• Calendario Semanal</text>
-        <text x="44" y="176" fill="#9CA3AF" font-family="JetBrains Mono, monospace" font-size="10">• Bloques Operativos</text>
-        <text x="44" y="196" fill="#9CA3AF" font-family="JetBrains Mono, monospace" font-size="10">• Hábitos &amp; Finanzas</text>
-        <text x="44" y="216" fill="#9CA3AF" font-family="JetBrains Mono, monospace" font-size="10">• AI Onboarding</text>
+        <text x="44" y="132" fill="#F3F4F6" font-family="Inter, sans-serif" font-size="13" font-weight="700">React 19 + Vite UI</text>
+        <text x="44" y="156" fill="#9CA3AF" font-family="JetBrains Mono, monospace" font-size="10">• Smart Slot Pomodoro</text>
+        <text x="44" y="176" fill="#9CA3AF" font-family="JetBrains Mono, monospace" font-size="10">• Carga Diaria (% 16h)</text>
+        <text x="44" y="196" fill="#9CA3AF" font-family="JetBrains Mono, monospace" font-size="10">• Hábitos &amp; Académico</text>
+        <text x="44" y="216" fill="#9CA3AF" font-family="JetBrains Mono, monospace" font-size="10">• Asistente Ideas IA</text>
 
         <rect x="268" y="80" width="196" height="176" rx="10" fill="#0E1525" stroke="#10B981" stroke-width="1.5"/>
         <text x="284" y="108" fill="#10B981" font-family="JetBrains Mono, monospace" font-size="11" font-weight="700">SERVER WORKSPACE</text>
         <text x="284" y="132" fill="#F3F4F6" font-family="Inter, sans-serif" font-size="13" font-weight="700">Express + Engine</text>
-        <text x="284" y="156" fill="#9CA3AF" font-family="JetBrains Mono, monospace" font-size="10">• Priority Matrix</text>
-        <text x="284" y="176" fill="#9CA3AF" font-family="JetBrains Mono, monospace" font-size="10">• Dynamic Replanner</text>
-        <text x="284" y="196" fill="#9CA3AF" font-family="JetBrains Mono, monospace" font-size="10">• Recurring Rules</text>
+        <text x="284" y="156" fill="#9CA3AF" font-family="JetBrains Mono, monospace" font-size="10">• Dynamic Slot Engine</text>
+        <text x="284" y="176" fill="#9CA3AF" font-family="JetBrains Mono, monospace" font-size="10">• Exam Priority Matrix</text>
+        <text x="284" y="196" fill="#9CA3AF" font-family="JetBrains Mono, monospace" font-size="10">• Recurring Habit Rules</text>
         <text x="284" y="216" fill="#38BDF8" font-family="JetBrains Mono, monospace" font-size="10">• Vitest Test Suite</text>
 
         <rect x="524" y="96" width="168" height="144" rx="10" fill="#111827" stroke="#38BDF8" stroke-width="1.4"/>
         <text x="540" y="124" fill="#38BDF8" font-family="JetBrains Mono, monospace" font-size="11" font-weight="700">PERSISTENCE</text>
         <text x="540" y="148" fill="#F3F4F6" font-family="Inter, sans-serif" font-size="13" font-weight="700">Prisma + SQLite</text>
         <text x="540" y="172" fill="#9CA3AF" font-family="JetBrains Mono, monospace" font-size="10">schema.prisma</text>
-        <text x="540" y="192" fill="#9CA3AF" font-family="JetBrains Mono, monospace" font-size="10">seed.ts Fuente Verdad</text>
+        <text x="540" y="192" fill="#9CA3AF" font-family="JetBrains Mono, monospace" font-size="10">Sync Bloques &amp; Hábitos</text>
         <text x="540" y="212" fill="#10B981" font-family="JetBrains Mono, monospace" font-size="10">ACID Transactions</text>
 
         <line x1="208" y1="168" x2="264" y2="168" stroke="#38BDF8" stroke-width="1.6" marker-end="url(#arrow-lf)"/>
@@ -185,21 +185,21 @@ function renderArchitectureDiagram(diagramId) {
       </svg>
     `,
     fittracker: `
-      <svg viewBox="0 0 720 340" role="img" aria-label="Diagrama de arquitectura FiTracker" xmlns="http://www.w3.org/2000/svg">
+      <svg viewBox="0 0 720 340" role="img" aria-label="Diagrama de arquitectura FiTracker PRO" xmlns="http://www.w3.org/2000/svg">
         <defs>
           <marker id="arrow-ft" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
             <path d="M 0 1 L 10 5 L 0 9 z" fill="#10B981"/>
           </marker>
         </defs>
         <rect width="720" height="340" rx="12" fill="#070B12"/>
-        <text x="24" y="30" fill="#10B981" font-family="JetBrains Mono, monospace" font-size="12" font-weight="700">ARCH // FITRACKER DOCKERIZED ANALYTICS &amp; FLOW PLATFORM</text>
+        <text x="24" y="30" fill="#10B981" font-family="JetBrains Mono, monospace" font-size="12" font-weight="700">ARCH // FITRACKER PRO (STRENGTH, TONNAGE, NUTRITION &amp; CLOUD SYNC)</text>
 
         <rect x="24" y="76" width="166" height="184" rx="10" fill="#111827" stroke="#38BDF8" stroke-width="1.4"/>
         <text x="40" y="104" fill="#38BDF8" font-family="JetBrains Mono, monospace" font-size="11" font-weight="700">SPA CLIENT</text>
-        <text x="40" y="128" fill="#F3F4F6" font-family="Inter, sans-serif" font-size="13" font-weight="700">React 19 + Vite</text>
-        <text x="40" y="152" fill="#9CA3AF" font-family="JetBrains Mono, monospace" font-size="10">• Recharts KPIs</text>
-        <text x="40" y="172" fill="#9CA3AF" font-family="JetBrains Mono, monospace" font-size="10">• IndexedDB Cache</text>
-        <text x="40" y="192" fill="#9CA3AF" font-family="JetBrains Mono, monospace" font-size="10">• Shared Calculators</text>
+        <text x="40" y="128" fill="#F3F4F6" font-family="Inter, sans-serif" font-size="13" font-weight="700">React 19 + TS</text>
+        <text x="40" y="152" fill="#9CA3AF" font-family="JetBrains Mono, monospace" font-size="10">• Rutinas &amp; Series</text>
+        <text x="40" y="172" fill="#9CA3AF" font-family="JetBrains Mono, monospace" font-size="10">• Tonelaje &amp; e1RM</text>
+        <text x="40" y="192" fill="#9CA3AF" font-family="JetBrains Mono, monospace" font-size="10">• Métricas &amp; Nutrición</text>
 
         <rect x="228" y="112" width="118" height="112" rx="8" fill="#0E1525" stroke="#10B981" stroke-width="1.4"/>
         <text x="242" y="142" fill="#10B981" font-family="JetBrains Mono, monospace" font-size="11" font-weight="700">NGINX</text>
@@ -210,8 +210,8 @@ function renderArchitectureDiagram(diagramId) {
         <text x="400" y="104" fill="#10B981" font-family="JetBrains Mono, monospace" font-size="11" font-weight="700">FASTAPI BACKEND</text>
         <text x="400" y="128" fill="#F3F4F6" font-family="Inter, sans-serif" font-size="13" font-weight="700">Python 3.12</text>
         <text x="400" y="152" fill="#9CA3AF" font-family="JetBrains Mono, monospace" font-size="10">• SQLAlchemy 2.0</text>
-        <text x="400" y="172" fill="#9CA3AF" font-family="JetBrains Mono, monospace" font-size="10">• Pydantic v2</text>
-        <text x="400" y="192" fill="#9CA3AF" font-family="JetBrains Mono, monospace" font-size="10">• Analytics Engine</text>
+        <text x="400" y="172" fill="#9CA3AF" font-family="JetBrains Mono, monospace" font-size="10">• Strength Analytics</text>
+        <text x="400" y="192" fill="#9CA3AF" font-family="JetBrains Mono, monospace" font-size="10">• Cloud Sync API</text>
 
         <rect x="582" y="88" width="114" height="76" rx="8" fill="#0E1525" stroke="#38BDF8" stroke-width="1.3"/>
         <text x="596" y="116" fill="#38BDF8" font-family="JetBrains Mono, monospace" font-size="10" font-weight="700">SQLITE DB</text>
@@ -219,7 +219,7 @@ function renderArchitectureDiagram(diagramId) {
 
         <rect x="582" y="182" width="114" height="76" rx="8" fill="#0E1525" stroke="#10B981" stroke-width="1.3"/>
         <text x="596" y="210" fill="#10B981" font-family="JetBrains Mono, monospace" font-size="10" font-weight="700">INTEGRATIONS</text>
-        <text x="596" y="232" fill="#9CA3AF" font-family="JetBrains Mono, monospace" font-size="9">Telegram + Webhook</text>
+        <text x="596" y="232" fill="#9CA3AF" font-family="JetBrains Mono, monospace" font-size="9">Telegram + LifeFlow</text>
 
         <line x1="190" y1="168" x2="224" y2="168" stroke="#10B981" stroke-width="1.6" marker-end="url(#arrow-ft)"/>
         <line x1="346" y1="168" x2="380" y2="168" stroke="#10B981" stroke-width="1.6" marker-end="url(#arrow-ft)"/>
@@ -992,87 +992,147 @@ function mountLifeflowSandbox(container) {
   render();
 }
 
-/* 4) SANDBOX FITRACKER: FINANCIAL & PERFORMANCE FLOW TRACKER */
+/* 4) SANDBOX FITRACKER PRO: STRENGTH TRAINING, TONNAGE / 1RM & WEEKLY PROGRESS */
 function mountFitTrackerSandbox(container) {
-  const flows = [
-    { id: 1, concept: "Honorarios Ingeniería Backend", type: "INGRESO", category: "Servicios", amount: 2400 },
-    { id: 2, concept: "Infraestructura VPS & Dominios", type: "GASTO", category: "Cloud Ops", amount: 68 },
-    { id: 3, concept: "Fondo Indexado / Reserva Liquidez", type: "INVERSION", category: "Portafolio", amount: 650 },
-    { id: 4, concept: "Suplementación & Gimnasio", type: "GASTO", category: "Rendimiento", amount: 95 },
+  const days = ["Lun", "Mar", "Mié", "Jue", "Vie", "Sáb", "Dom"];
+  const weeklyGoalDays = 4;
+
+  const initialSets = [
+    { id: 1, exercise: "Sentadilla Libre", day: "Lun", weight: 120, reps: 5, sets: 4 },
+    { id: 2, exercise: "Press de Banca Plano", day: "Mar", weight: 95, reps: 6, sets: 4 },
+    { id: 3, exercise: "Peso Muerto Convencional", day: "Jue", weight: 140, reps: 4, sets: 3 },
+    { id: 4, exercise: "Remo con Barra", day: "Vie", weight: 85, reps: 8, sets: 4 },
   ];
+  let workoutSets = initialSets.map((item) => ({ ...item }));
   let nextId = 5;
+
+  const calcEpley1RM = (weight, reps) => (reps <= 1 ? weight : weight * (1 + reps / 30));
 
   container.innerHTML = `
     <div class="sandbox-grid">
       <section class="sandbox-panel">
-        <h3>01 // REGISTRAR MOVIMIENTO / FLUJO</h3>
+        <h3>01 // REGISTRAR SERIE (FUERZA &amp; TONELAJE)</h3>
+        <div class="preset-row">
+          <button class="preset-btn is-active" type="button" data-ft-preset="upper">+ Preset Tren Superior</button>
+          <button class="preset-btn" type="button" data-ft-preset="lower">+ Preset Fuerza Pierna</button>
+          <button class="preset-btn" type="button" data-ft-preset="reset">↺ Reset Base</button>
+        </div>
         <form id="ft-form" class="form-grid">
           <div class="field field-full">
-            <label for="ft-concept">Concepto</label>
-            <input id="ft-concept" type="text" required placeholder="Ej: Consultoría Pipeline ETL" />
+            <label for="ft-exercise">Ejercicio</label>
+            <input id="ft-exercise" type="text" required value="Press Militar Barra" placeholder="Ej: Sentadilla, Press Banca..." />
           </div>
           <div class="field">
-            <label for="ft-type">Tipo de Flujo</label>
-            <select id="ft-type">
-              <option value="INGRESO">INGRESO (+)</option>
-              <option value="GASTO">GASTO (-)</option>
-              <option value="INVERSION">INVERSIÓN (CAPEX)</option>
+            <label for="ft-day">Día de la Semana</label>
+            <select id="ft-day">
+              ${days.map((d) => `<option value="${d}">${d}</option>`).join("")}
             </select>
           </div>
           <div class="field">
-            <label for="ft-amount">Monto (USD)</label>
-            <input id="ft-amount" type="number" min="1" step="1" value="350" required />
+            <label for="ft-weight">Peso (kg)</label>
+            <input id="ft-weight" type="number" min="1" max="500" step="0.5" value="65" required />
+          </div>
+          <div class="field">
+            <label for="ft-reps">Repeticiones</label>
+            <input id="ft-reps" type="number" min="1" max="50" step="1" value="6" required />
+          </div>
+          <div class="field">
+            <label for="ft-sets">Series</label>
+            <input id="ft-sets" type="number" min="1" max="20" step="1" value="4" required />
           </div>
           <div class="field field-full">
-            <label for="ft-cat">Categoría</label>
-            <input id="ft-cat" type="text" value="Operación" required />
+            <div class="formula-preview mono" id="ft-preview">e1RM Epley: 78.0 kg · Tonelaje bloque: +1,560 kg</div>
           </div>
           <div class="field field-full">
-            <button class="btn btn-emerald" type="submit">+ Impactar Flujo &amp; Recalcular KPIs</button>
+            <button class="btn btn-emerald" type="submit">+ Registrar Series &amp; Recalcular Progreso</button>
           </div>
         </form>
       </section>
 
       <section class="sandbox-panel">
-        <h3>02 // KPIS FINANCIEROS &amp; MÉTRICAS EN VIVO</h3>
+        <h3>02 // TONELAJE, 1RM &amp; PROGRESO SEMANAL</h3>
         <div class="kpi-grid-2">
-          <div class="kpi-stat"><span>FLUJO NETO DISPONIBLE</span><strong id="ft-kpi-net">$0</strong></div>
-          <div class="kpi-stat"><span>TASA AHORRO + INV</span><strong class="cyan" id="ft-kpi-rate">0%</strong></div>
-          <div class="kpi-stat"><span>INGRESOS TOTALES</span><strong id="ft-kpi-inc">$0</strong></div>
-          <div class="kpi-stat"><span>EGRESOS OPERATIVOS</span><strong class="amber" id="ft-kpi-exp">$0</strong></div>
+          <div class="kpi-stat"><span>TONELAJE SEMANAL</span><strong id="ft-kpi-ton">0 kg</strong></div>
+          <div class="kpi-stat"><span>MEJOR e1RM (EPLEY)</span><strong class="cyan" id="ft-kpi-1rm">0 kg</strong></div>
+          <div class="kpi-stat"><span>VOLUMEN TOTAL</span><strong id="ft-kpi-vol">0 Series</strong></div>
+          <div class="kpi-stat"><span>META SEMANAL</span><strong class="amber" id="ft-kpi-goal">0 / 4 Días</strong></div>
         </div>
+        <div class="weekly-bars" id="ft-weekly-bars" aria-label="Distribución de tonelaje semanal"></div>
         <div class="ledger-table" id="ft-list"></div>
       </section>
     </div>
   `;
 
+  const exInput = container.querySelector("#ft-exercise");
+  const daySelect = container.querySelector("#ft-day");
+  const weightInput = container.querySelector("#ft-weight");
+  const repsInput = container.querySelector("#ft-reps");
+  const setsInput = container.querySelector("#ft-sets");
+
+  function updatePreview() {
+    const w = Math.max(1, Number(weightInput.value) || 0);
+    const r = Math.max(1, Number(repsInput.value) || 1);
+    const s = Math.max(1, Number(setsInput.value) || 1);
+    const e1rm = calcEpley1RM(w, r);
+    const tonnage = w * r * s;
+    container.querySelector("#ft-preview").textContent =
+      `e1RM Epley: ${e1rm.toFixed(1)} kg · Tonelaje bloque: +${tonnage.toLocaleString("en-US")} kg`;
+  }
+
   function render() {
-    const income = flows.filter((f) => f.type === "INGRESO").reduce((a, f) => a + f.amount, 0);
-    const expense = flows.filter((f) => f.type === "GASTO").reduce((a, f) => a + f.amount, 0);
-    const invest = flows.filter((f) => f.type === "INVERSION").reduce((a, f) => a + f.amount, 0);
-    const net = income - expense - invest;
-    const savingsRate = income > 0 ? Math.round(((income - expense) / income) * 100) : 0;
+    const totalTonnage = workoutSets.reduce((acc, item) => acc + item.weight * item.reps * item.sets, 0);
+    const totalSeries = workoutSets.reduce((acc, item) => acc + item.sets, 0);
+    const best1RM = workoutSets.reduce((max, item) => Math.max(max, calcEpley1RM(item.weight, item.reps)), 0);
+    const activeDays = new Set(workoutSets.map((item) => item.day));
+    const goalPct = Math.min(100, Math.round((activeDays.size / weeklyGoalDays) * 100));
 
-    container.querySelector("#ft-kpi-net").textContent = `$${net.toLocaleString("en-US")}`;
-    container.querySelector("#ft-kpi-rate").textContent = `${savingsRate}%`;
-    container.querySelector("#ft-kpi-inc").textContent = `+$${income.toLocaleString("en-US")}`;
-    container.querySelector("#ft-kpi-exp").textContent = `-$${expense.toLocaleString("en-US")}`;
+    const tonnageLabel =
+      totalTonnage >= 1000
+        ? `${totalTonnage.toLocaleString("en-US")} kg (${(totalTonnage / 1000).toFixed(2)} Tn)`
+        : `${totalTonnage.toLocaleString("en-US")} kg`;
 
-    container.querySelector("#ft-list").innerHTML = flows
-      .map((f) => {
-        const badge = f.type === "INGRESO" ? "badge-ok" : f.type === "INVERSION" ? "badge-info" : "badge-warn";
-        const sign = f.type === "INGRESO" ? "+" : "-";
+    container.querySelector("#ft-kpi-ton").textContent = tonnageLabel;
+    container.querySelector("#ft-kpi-1rm").textContent = `${best1RM.toFixed(1)} kg`;
+    container.querySelector("#ft-kpi-vol").textContent = `${totalSeries} Series`;
+    container.querySelector("#ft-kpi-goal").textContent = `${activeDays.size} / ${weeklyGoalDays} Días (${goalPct}%)`;
+
+    const tonnageByDay = Object.fromEntries(days.map((d) => [d, 0]));
+    workoutSets.forEach((item) => {
+      tonnageByDay[item.day] = (tonnageByDay[item.day] || 0) + item.weight * item.reps * item.sets;
+    });
+    const maxDayTonnage = Math.max(1, ...Object.values(tonnageByDay));
+
+    container.querySelector("#ft-weekly-bars").innerHTML = days
+      .map((d) => {
+        const val = tonnageByDay[d] || 0;
+        const heightPct = val > 0 ? Math.max(16, Math.round((val / maxDayTonnage) * 100)) : 4;
+        return `
+          <div class="weekly-bar-col" title="${d}: ${val.toLocaleString("en-US")} kg">
+            <div class="weekly-bar-track">
+              <div class="weekly-bar-fill" style="height:${heightPct}%;opacity:${val > 0 ? 1 : 0.25};"></div>
+            </div>
+            <span class="weekly-bar-label">${d}</span>
+          </div>
+        `;
+      })
+      .join("");
+
+    container.querySelector("#ft-list").innerHTML = workoutSets
+      .map((item) => {
+        const tonnage = item.weight * item.reps * item.sets;
+        const e1rm = calcEpley1RM(item.weight, item.reps);
         return `
           <div class="ledger-item">
             <div>
-              <strong style="font-size:0.86rem;">${escapeHtml(f.concept)}</strong>
+              <strong style="font-size:0.86rem;">${escapeHtml(item.exercise)}</strong>
               <div class="mono" style="font-size:0.71rem;color:var(--text-dim);">
-                <span class="badge-pill ${badge}">${escapeHtml(f.type)}</span> · ${escapeHtml(f.category)}
+                <span class="badge-pill badge-ok">${escapeHtml(item.day)}</span>
+                · ${item.sets}×${item.reps} @ ${item.weight}kg · e1RM ${e1rm.toFixed(1)}kg
               </div>
             </div>
             <div class="ledger-actions">
-              <span class="mono" style="font-size:0.84rem;font-weight:700;">${sign}$${f.amount}</span>
-              <button class="icon-btn" type="button" data-ft-del="${f.id}">✕</button>
+              <span class="mono" style="font-size:0.82rem;font-weight:700;color:var(--emerald);">+${tonnage.toLocaleString("en-US")}kg</span>
+              <button class="icon-btn" type="button" data-ft-del="${item.id}" aria-label="Eliminar registro">✕</button>
             </div>
           </div>
         `;
@@ -1080,26 +1140,44 @@ function mountFitTrackerSandbox(container) {
       .join("");
   }
 
+  container.querySelectorAll("[data-ft-preset]").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      container.querySelectorAll("[data-ft-preset]").forEach((b) => b.classList.remove("is-active"));
+      btn.classList.add("is-active");
+      const preset = btn.dataset.ftPreset;
+      if (preset === "upper") {
+        workoutSets.unshift({ id: nextId++, exercise: "Press Inclinado Mancuernas", day: "Mié", weight: 75, reps: 8, sets: 4 });
+      } else if (preset === "lower") {
+        workoutSets.unshift({ id: nextId++, exercise: "Sentadilla Búlgara", day: "Sáb", weight: 70, reps: 8, sets: 3 });
+      } else if (preset === "reset") {
+        workoutSets = initialSets.map((item) => ({ ...item }));
+      }
+      render();
+    });
+  });
+
   container.querySelector("#ft-form").addEventListener("submit", (e) => {
     e.preventDefault();
-    const concept = container.querySelector("#ft-concept").value.trim();
-    const type = container.querySelector("#ft-type").value;
-    const amount = Math.max(1, Number(container.querySelector("#ft-amount").value) || 100);
-    const category = container.querySelector("#ft-cat").value.trim() || "General";
-    if (!concept) return;
-    flows.unshift({ id: nextId++, concept, type, category, amount });
-    container.querySelector("#ft-concept").value = "";
+    const exercise = exInput.value.trim();
+    const day = daySelect.value;
+    const weight = Math.max(1, Number(weightInput.value) || 20);
+    const reps = Math.max(1, Math.round(Number(repsInput.value) || 5));
+    const sets = Math.max(1, Math.round(Number(setsInput.value) || 3));
+    if (!exercise) return;
+    workoutSets.unshift({ id: nextId++, exercise, day, weight, reps, sets });
     render();
   });
 
   container.querySelector("#ft-list").addEventListener("click", (e) => {
     const del = e.target.closest("[data-ft-del]");
     if (!del) return;
-    const idx = flows.findIndex((f) => f.id === Number(del.dataset.ftDel));
-    if (idx !== -1) flows.splice(idx, 1);
+    const idx = workoutSets.findIndex((item) => item.id === Number(del.dataset.ftDel));
+    if (idx !== -1) workoutSets.splice(idx, 1);
     render();
   });
 
+  [weightInput, repsInput, setsInput].forEach((el) => el.addEventListener("input", updatePreview));
+  updatePreview();
   render();
 }
 
