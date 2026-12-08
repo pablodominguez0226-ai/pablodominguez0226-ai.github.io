@@ -9,7 +9,7 @@
     "githubUrl": "https://github.com/pablodominguez0226-ai",
     "linkedinUrl": "https://www.linkedin.com/in/pablo-dominguez-460a811a1/",
     "cvUrl": "assets/CV_Pablo_Gabriel_Dominguez.pdf",
-    "lastPortfolioSync": "2026-12-08T13:04:51Z"
+    "lastPortfolioSync": "2026-12-08T13:34:54Z"
   },
   "projects": [
     {
@@ -308,9 +308,9 @@
       "demoTitle": "Sandbox ETL · Simulador de Pipeline",
       "repositoryUrl": "https://github.com/pablodominguez0226-ai/data-engineering-lab-server-02",
       "githubSync": {
-        "lastUpdated": "2026-12-08T13:04:48Z",
-        "latestCommitSha": "9d7ef22",
-        "latestCommitMessage": "auto-cv: sync 15 repositories [2026-12-08 13:04 ART]",
+        "lastUpdated": "2026-12-08T13:34:51Z",
+        "latestCommitSha": "062ee39",
+        "latestCommitMessage": "auto-cv: sync 15 repositories [2026-12-08 13:34 ART]",
         "primaryLanguage": "Python"
       }
     }
