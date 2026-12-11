@@ -9,7 +9,7 @@
     "githubUrl": "https://github.com/pablodominguez0226-ai",
     "linkedinUrl": "https://www.linkedin.com/in/pablo-dominguez-460a811a1/",
     "cvUrl": "assets/CV_Pablo_Gabriel_Dominguez.pdf",
-    "lastPortfolioSync": "2026-12-11T01:36:35Z"
+    "lastPortfolioSync": "2026-12-11T02:06:39Z"
   },
   "projects": [
     {
@@ -69,9 +69,9 @@
       "demoTitle": "Sandbox Trading Hub · Lotaje & Agentes",
       "repositoryUrl": "https://github.com/pablodominguez0226-ai/multi-agent-trading-telemetry-hub",
       "githubSync": {
-        "lastUpdated": "2026-12-07T18:46:19Z",
-        "latestCommitSha": "e7ffca9",
-        "latestCommitMessage": "feat: add trading control plane master orchestrator and risk guard",
+        "lastUpdated": "2026-12-11T01:51:40Z",
+        "latestCommitSha": "e5aa873",
+        "latestCommitMessage": "feat(reconcile): startup MT5 inventory sync and strict duplicate exposure guard",
         "primaryLanguage": "TypeScript / Python"
       }
     },
@@ -308,9 +308,9 @@
       "demoTitle": "Sandbox ETL · Simulador de Pipeline",
       "repositoryUrl": "https://github.com/pablodominguez0226-ai/data-engineering-lab-server-02",
       "githubSync": {
-        "lastUpdated": "2026-12-11T01:36:31Z",
-        "latestCommitSha": "e259ad7",
-        "latestCommitMessage": "auto-cv: sync 15 repositories [2026-12-11 01:36 ART]",
+        "lastUpdated": "2026-12-11T02:06:35Z",
+        "latestCommitSha": "37f4e66",
+        "latestCommitMessage": "auto-cv: sync 15 repositories [2026-12-11 02:06 ART]",
         "primaryLanguage": "Python"
       }
     }
